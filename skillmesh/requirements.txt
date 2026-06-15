@@ -1,0 +1,10 @@
+faiss-cpu>=1.7.4
+networkx>=3.0
+numpy>=1.24
+scikit-learn>=1.3
+requests>=2.31
+
+# Optional, higher-quality embeddings (downloads a small model once, then
+# fully offline). Enable via CONFIG["vector_store"]["use_sentence_transformers"]
+# in config.py.
+# sentence-transformers>=2.2
