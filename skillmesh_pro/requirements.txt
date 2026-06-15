@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+streamlit
+faiss-cpu
+sentence-transformers
+networkx
+pillow
+pydantic
